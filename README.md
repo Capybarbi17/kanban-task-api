@@ -18,9 +18,15 @@ REST API for Kanban-style task management. Users create boards with columns (To 
 
 ```bash
 npm install
-cp .env.example .env
-# Edit .env if your MongoDB URI differs
+# Create a .env file with PORT and MONGODB_URI (see below)
 npm run dev
+```
+
+Create `.env` in the project root:
+
+```
+PORT=3000
+MONGODB_URI=mongodb://127.0.0.1:27017/kanban_tasks
 ```
 
 Server runs at `http://localhost:3000`.
@@ -109,7 +115,3 @@ src/
   app.js
   index.js
 ```
-
-## Homework II MongoDB queries
-
-See `homework/queries.md` for aggregation examples (users, orders).
